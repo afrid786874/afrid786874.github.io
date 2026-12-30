@@ -204,7 +204,7 @@ Feel free to connect with me for professional opportunities, collaborations and 
 
 - **Email:** [mullamohammedafrid.cse@gmail.com](mailto:mullamohammedafrid.cse@gmail.com)
 - **GitHub:** [github.com/afrid786874](https://github.com/afrid786874)
-- **LinkedIn:** Available through my portfolio website.
+- **LinkedIn:**https://www.linkedin.com/in/mulla-mohammed-afrid-079b42414/
 
 ---
 
